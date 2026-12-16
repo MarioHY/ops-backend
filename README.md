@@ -1,7 +1,4 @@
-## 脚手架
-```
-这是一个脚手架项目，可以根据这个项目去生产一个基础框架
-```
+## OPS后端
 
 目前使用到的pkg
 ```cmd
@@ -12,14 +9,7 @@ go get github.com/golang-jwt/jwt/v5
 ```
 
 ## go语言服务部署
-### 如何部署
-1. 获取代码
-2. 编译成一个二进制包
-3. ./二进制包 --> 镜像
-4. 推送到镜像仓库
-5. docker run 
-6. yaml
-### 1.1 使用docker部署
+### 使用docker部署
 #### 代码编译
 window编译
 ```cmd
@@ -58,7 +48,7 @@ docker login 192.168.29.14 -u user -p 123456@Qq
 docker push 192.168.29.14/app/demo:v1.0
 ```
 
-### 1.2 使用k8s部署
+### 使用k8s部署
 > vi deploy-svc.yaml
 ```yaml
 apiVersion: v1
