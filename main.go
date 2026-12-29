@@ -2,11 +2,11 @@
 package main
 
 import (
-	"scaffolddemo/config"
-	_ "scaffolddemo/config" // 特殊导入，不使用该包名的任何一个方法，执行init函数
-	"scaffolddemo/middleware"
-	"scaffolddemo/routers"
-	"scaffolddemo/utils/logs"
+	"ops-backend/config"
+	_ "ops-backend/config" // 特殊导入，不使用该包名的任何一个方法，执行init函数
+	"ops-backend/middleware"
+	"ops-backend/routers"
+	"ops-backend/utils/logs"
 
 	"github.com/gin-gonic/gin"
 )

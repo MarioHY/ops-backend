@@ -1,4 +1,4 @@
-module scaffolddemo
+module ops-backend
 
 go 1.27.3
 

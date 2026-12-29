@@ -1,7 +1,7 @@
 package auth
 
 import (
-	"scaffolddemo/controllers/auth"
+	"ops-backend/controllers/auth"
 
 	"github.com/gin-gonic/gin"
 )

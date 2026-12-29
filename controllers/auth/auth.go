@@ -1,9 +1,9 @@
 package auth
 
 import (
-	"scaffolddemo/config"
-	"scaffolddemo/utils/jwtutil"
-	"scaffolddemo/utils/logs"
+	"ops-backend/config"
+	"ops-backend/utils/jwtutil"
+	"ops-backend/utils/logs"
 
 	"github.com/gin-gonic/gin"
 )

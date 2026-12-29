@@ -36,7 +36,7 @@
 ```
 
 ## 集群信息存储
-暂定信息直接存储到k8s集群的etcd中，不用额外数据库中间件
+暂定信息直接存储到k8s集群的etcd中，不用额外数据库中间件,后续考虑改sqlite
 ```yaml
 apiVersion: v1
 kind: Secret

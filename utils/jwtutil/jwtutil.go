@@ -2,8 +2,8 @@ package jwtutil
 
 import (
 	"errors"
-	"scaffolddemo/config"
-	"scaffolddemo/utils/logs"
+	"ops-backend/config"
+	"ops-backend/utils/logs"
 	"time"
 
 	"github.com/golang-jwt/jwt/v5"

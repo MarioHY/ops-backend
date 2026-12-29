@@ -2,7 +2,7 @@
 package routers
 
 import (
-	"scaffolddemo/routers/auth"
+	"ops-backend/routers/auth"
 
 	"github.com/gin-gonic/gin"
 )
